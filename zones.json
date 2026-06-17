@@ -1,0 +1,39 @@
+{
+  "StoreId": 1,
+  "ApiBaseUrl": "http://localhost:8888",
+  "StaleMs": 5000,
+  "Beacons": [
+    {
+      "Uuid": "e2c56db5-dffb-48d2-b060-d0f5a71096e0",
+      "Major": 40011,
+      "Minor": 56337,
+      "Mac": "C3:00:00:3F:45:26",
+      "Zone": 1,
+      "GridId": 466
+    },
+    {
+      "Uuid": "e2c56db5-dffb-48d2-b060-d0f5a71096e0",
+      "Major": 40011,
+      "Minor": 56338,
+      "Mac": "C3:00:00:3F:45:27",
+      "Zone": 2,
+      "GridId": 321
+    },
+    {
+      "Uuid": "e2c56db5-dffb-48d2-b060-d0f5a71096e0",
+      "Major": 40011,
+      "Minor": 56321,
+      "Mac": "C3:00:00:3F:45:16",
+      "Zone": 3,
+      "GridId": 333
+    },
+    {
+      "Uuid": "e2c56db5-dffb-48d2-b060-d0f5a71096e0",
+      "Major": 40011,
+      "Minor": 56325,
+      "Mac": "C3:00:00:3F:45:1A",
+      "Zone": 4,
+      "GridId": 43
+    }
+  ]
+}

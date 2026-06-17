@@ -1,0 +1,14 @@
+# Build
+bin/
+obj/
+
+# IDE
+.idea/
+*.iml
+.vs/
+
+# Beacon scan logs (generated at runtime)
+beacon-*.csv
+
+# Optional: local zone config (keep zones.example.json in repo)
+# zones.json
